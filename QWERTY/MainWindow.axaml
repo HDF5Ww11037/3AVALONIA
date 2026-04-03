@@ -1,0 +1,37 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Width="300"
+        Height="350"
+        CanResize="False"
+        x:Class="QWERTY.MainWindow"
+        Title="be be be be">
+    <StackPanel>
+        
+        <TextBlock Margin="0 10 0 15" Text="-- Запишите данные --" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+        <Separator Margin="5 0 5 15"/>
+        
+        <StackPanel >
+            <TextBox Margin="5 0 5 10" Name="FirsName" Watermark="*Введите Имя: "/>
+            <TextBox Margin="5 0 5 10" Name="LastName" Watermark="*Введите Фамилию: "/>
+            <TextBox Margin="5 0 5 10" Name="SurName" Watermark="Введите Отчество: "/>
+        </StackPanel>
+        
+        <StackPanel Margin="5 0 0 10" Orientation="Horizontal" > 
+            <RadioButton Margin="5 0 0 0" Name="Male" Content="Мужской" GroupName="sex"/>
+            <RadioButton Margin="5 0 0 0" Name="Female" Content="Женский" GroupName="sex"/>
+            <RadioButton Margin="5 0 0 0" Name="Intersex" Content="Другой" GroupName="sex"/>
+        </StackPanel>
+        
+        <StackPanel Margin="5 0 0 0" Orientation="Horizontal"  > 
+            <RadioButton Name="Turn18yo" Content="Есть 18" GroupName="Age"/>
+            <RadioButton Margin="7 0 0 0" Name="NotTurn18yo" Content="Нет 18" GroupName="Age"/>
+        </StackPanel>
+        <TextBlock Name="ErrorName" Foreground="Crimson" FontSize="12"/>
+        <TextBlock Name="ClearName" Foreground="Lime" FontSize="12"/>
+        <Button Height="30" Width="250" FontWeight="SemiBold" HorizontalAlignment="Center"  HorizontalContentAlignment="Center" Content="-- Сохранить --" 
+                Click="Button_OnClick_Check"/>
+    </StackPanel>
+</Window>
